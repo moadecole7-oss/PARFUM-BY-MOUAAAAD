@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Parfum by Mouad – Collection 17 Rway7</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+body {
+    margin:0;
+    font-family:'Poppins',sans-serif;
+    background:#f8f7f5;
+    color:#222;
+}
+header{
+    background:linear-gradient(135deg,#0d0d0d,#1a1a1a);
+    color:#fff;
+    text-align:center;
+    padding:35px 20px;
+}
+.logo{font-size:36px;font-weight:700;letter-spacing:3px;color:#c9a35a;}
+header h1{margin-top:10px;font-size:24px;font-weight:400;color:#eee;}
+.hero{
+    width:100%;
+    height:300px;
+    background-image:url('https://images.unsplash.com/photo-1600185365501-3a1d73a4e7e9?auto=format&fit=crop&w=1200&q=80');
+    background-size:cover;
+    background-position:center;
+    filter:brightness(70%);
+}
+.section-title{text-align:center;font-size:28px;margin:40px 0 20px;font-weight:600;color:#1c1c1c;}
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+    padding:20px 40px;
+    max-width:1400px;
+    margin:auto;
+}
+.card{
+    background:#fff;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+    cursor:pointer;
+    transition:0.4s;
+    position:relative;
+}
+.card:hover{transform:translateY(-8px);box-shadow:0 15px 35px rgba(0,0,0,0.25);}
+.card img{width:100%;height:180px;object-fit:cover;transition:0.4s;}
+.card:hover img{transform:scale(1.08);}
+.info{padding:15px;}
+.info h3{margin:0;font-size:18px;font-weight:600;color:#111;}
+.info p{margin-top:6px;font-size:14px;color:#555;}
+#orderForm{max-width:500px;margin:40px auto;background:#fff;padding:30px;border-radius:15px;box-shadow:0 10px 25px rgba(0,0,0,0.15);display:none;}
+#orderForm h2{text-align:center;margin-bottom:20px;font-size:22px;}
+input{width:100%;padding:12px;margin:10px 0;border:1px solid #ccc;border-radius:8px;font-size:16px;}
+button{width:100%;padding:14px;background:#c9a35a;border:none;color:#fff;font-size:16px;font-weight:600;border-radius:10px;cursor:pointer;transition:0.3s;}
+button:hover{background:#b38e4f;}
+#successMessage{max-width:450px;margin:40px auto;padding:25px;background:#0d0d0d;color:white;border-radius:12px;text-align:center;display:none;font-size:16px;}
+footer{background:#111;color:#fff;text-align:center;padding:20px;margin-top:40px;font-size:15px;}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">Parfum by Mouad</div>
+<h1>mr7ba bikom kamlin o b a5ass taha </h1>
+</header>
+
+<div class="hero"></div>
+
+<h2 class="section-title">Nos Parfums Exclusifs</h2>
+
+<div class="grid">
+    <!-- 17 PARFUMS -->
+    <div class="card" onclick="selectPerfume('Sauvage')">
+        <img src="https://images.unsplash.com/photo-1599840408576-2f37d64d60a4?auto=format&fit=crop&w=800&q=80">
+        <div class="info"><h3>Sauvage</h3><p>Prix : 1050 DH</p></div>
+    </div>
+    <div class="card" onclick="selectPerfume('Bleu de Chanel')">
+        <img src="https://images.unsplash.com/photo-1616628182506-151797f63085?auto=format&fit=crop&w=800&q=80">
+        <div class="info"><h3>Bleu de Chanel</h3><p>Prix : 1250 DH</p></div>
+    </div>
+    <div class="card" onclick="selectPerfume('Armani Code')">
+        <img src="https://images.unsplash.com/photo-1600185364909-c3ea1c5d26d6?auto=format&fit=crop&w=800&q=80">
+        <div class="info"><h3>Armani Code</h3><p>Prix : 980 DH</p></div>
+    </div>
+    <div class="card" onclick="selectPerfume('Acqua di Gio')">
+        <img src="https://images.unsplash.com/photo-1583201582271-dfa5e1656ff1?auto=format&fit=crop&w=800&q=80">
+        <div class="info"><h3>Acqua di Gio</h3><p>Prix : 900 DH</p></div>
+    </div>
+    <div class="card" onclick="selectPerfume('Le Male')">
+        <img src="https://images.unsplash.com/photo-1611121536090-116e2c92b02a?auto=format&fit=crop&w=800&q=80">
+        <div class="info"><h3>Le Male</h3><p>Prix : 800 DH</p></div>
+    </div>
+    <div class="card" onclick="selectPerfume('Invictus')">
+        <img src="https://images.unsplash.com/photo-1611121429815-3f5d9f5c6317?auto=format&fit=crop&w=800&q=80">
+        <div class="info"><h3>Invictus</h3><p>Prix : 950 DH</p></div>
+    </div>
+    <div class="card" onclick="selectPerfume('1 Million')">
+        <img src="https://images.unsplash.com/photo-1612182061892-4a7f6e1b9d32?auto=format&fit=crop&w=800&q=80">
+        <div class="info"><h3>1 Million</h3><p>Prix : 1020 DH</p></div>
+    </div>
+    <div class="card" onclick="selectPerfume('Pure XS')">
+        <img src="https://images.unsplash.com/photo-1612182061643-1c9b6f915d2b?auto=format&fit=crop&w=800&q=80">
+        <div class="info"><h3>Pure XS</h3><p>Prix : 990 DH</p></div>
+    </div>
+    <div class="card" onclick="selectPerfume('Bad Boy')">
+        <img src="https://images.unsplash.com/photo-1612182061601-18f77e34f934?auto=format&fit=crop&w=800&q=80">
+        <div class="info"><h3>Bad Boy</h3><p>Prix : 970 DH</p></div>
+    </div>
+    <div class="card" onclick="selectPerfume('Y')">
+        <img src="https://images.unsplash.com/photo-1612182061596-1c4b5f7c9b35?auto=format&fit=crop&w=800&q=80">
+        <div class="info"><h3>Y</h3><p>Prix : 1000 DH</p></div>
+    </div>
+    <div class="card" onclick="selectPerfume('Hugo Boss')">
+        <img src="https://images.unsplash.com/photo-1612182061700-2a3a42f8c634?auto=format&fit=crop&w=800&q=80">
+        <div class="info"><h3>Hugo Boss</h3><p>Prix : 940 DH</p></div>
+    </div>
+    <div class="card" onclick="selectPerfume('Tom Ford Noir')">
+        <img src="https://images.unsplash.com/photo-1612182061635-1f3c3e6d2b42?auto=format&fit=crop&w=800&q=80">
+        <div class="info"><h3>Tom Ford Noir</h3><p>Prix : 1300 DH</p></div>
+    </div>
+    <div class="card" onclick="selectPerfume('Dior Homme')">
+        <img src="https://images.unsplash.com/photo-1612182061600-3c1f6e5c2d1b?auto=format&fit=crop&w=800&q=80">
+        <div class="info"><h3>Dior Homme</h3><p>Prix : 1150 DH</p></div>
+    </div>
+    <div class="card" onclick="selectPerfume('Viktor & Rolf')">
+        <img src="https://images.unsplash.com/photo-1612182061625-1a3e5f2c2b45?auto=format&fit=crop&w=800&q=80">
+        <div class="info"><h3>Viktor & Rolf</h3><p>Prix : 1250 DH</p></div>
+    </div>
+    <div class="card" onclick="selectPerfume('Gucci Guilty')">
+        <img src="https://images.unsplash.com/photo-1612182061690-2c4f7d3b9c32?auto=format&fit=crop&w=800&q=80">
+        <div class="info"><h3>Gucci Guilty</h3><p>Prix : 1080 DH</p></div>
+    </div>
+    <div class="card" onclick="selectPerfume('Mont Blanc Legend')">
+        <img src="https://images.unsplash.com/photo-1612182061620-1b4e5f3c2b47?auto=format&fit=crop&w=800&q=80">
+        <div class="info"><h3>Mont Blanc Legend</h3><p>Prix : 990 DH</p></div>
+    </div>
+    <div class="card" onclick="selectPerfume('Jean Paul Gaultier')">
+        <img src="https://images.unsplash.com/photo-1612182061615-1d3b5f2d2b41?auto=format&fit=crop&w=800&q=80">
+        <div class="info"><h3>Jean Paul Gaultier</h3><p>Prix : 1120 DH</p></div>
+    </div>
+</div>
+
+<div id="orderForm">
+<h2>Complétez votre commande</h2>
+<input id="name" type="text" placeholder="smiya dylk alhmar" required>
+<input id="surname" type="text" placeholder="Kinytek alklb" required>
+<input id="city" type="text" placeholder="Lmdina al3robi" required>
+<input id="phone" type="tel" placeholder="Numéro de téléphone" required>
+<input id="perfumeSelected" type="text" readonly placeholder="Parfum choisi">
+<button onclick="submitOrder()">Confirmer la commande </button>
+</div>
+
+<div id="successMessage">
+<h2>Votre commande est faite avec succès  ! HHHHHHH MBROK 3LIK NSSBT 3LEEK</h2>
+<p>Merci de patienter ❤️</p>
+</div>
+
+<footer>
+© 2025 Parfum by Mouad – mr7ba bikom kamlin o b a5ass taha 
+</footer>
+
+<script>
+function selectPerfume(name){
+    document.getElementById("perfumeSelected").value=name;
+    document.getElementById("orderForm").style.display="block";
+    window.scrollTo(0,document.body.scrollHeight);
+}
+function submitOrder(){
+    document.getElementById("orderForm").style.display="none";
+    document.getElementById("successMessage").style.display="block";
+    window.scrollTo(0,document.body.scrollHeight);
+}
+</script>
+
+</body>
+</html>
